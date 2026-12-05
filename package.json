@@ -25,7 +25,7 @@
     "sass": "^1.108.2",
     "sass-migrator": "^2.7.0",
     "stylelint": "^17.15.0",
-    "stylelint-config-standard": "^40.0.0",
+    "stylelint-config-standard": "^41.0.0",
     "stylelint-config-standard-scss": "^17.0.0"
   },
   "rtlcssConfig": {
