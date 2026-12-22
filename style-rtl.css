@@ -1473,7 +1473,7 @@ a:focus-visible {
 
 .fp-intro__frame {
   position: absolute;
-  inset: -14px 6px 10px -10px;
+  inset: -14px -10px 10px 6px;
   border: 3px dashed var(--apricot);
   transform: rotate(-4deg);
   border-radius: 42% 58% 45% 55%/58% 48% 52% 42%;
@@ -2143,7 +2143,7 @@ a:focus-visible {
 
 .page-blob__frame {
   position: absolute;
-  inset: -12px 4px 8px -8px;
+  inset: -12px -8px 8px 4px;
   border: 3px dashed var(--apricot);
   transform: rotate(-4deg);
   border-radius: 42% 58% 45% 55%/58% 48% 52% 42%;
@@ -2478,7 +2478,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   content: "";
   position: absolute;
   z-index: 0;
-  inset: -13px -9px -9px -13px;
+  inset: -13px -13px -9px -9px;
   border: 3px dashed var(--apricot);
   transform: rotate(-3deg);
   pointer-events: none;
