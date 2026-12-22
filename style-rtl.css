@@ -919,7 +919,7 @@ a:focus-visible {
 
 .squiggle {
   white-space: nowrap;
-  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 12" preserveAspectRatio="none"><path d="M2 9 Q20 3 40 8 T80 6 T118 8" fill="none" stroke="%23f0ae73" stroke-width="5" stroke-linecap="round"/></svg>') no-repeat bottom right/100% 0.22em;
+  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 12" preserveAspectRatio="none"><path d="M2 9 Q20 3 40 8 T80 6 T118 8" fill="none" stroke="%23f0ae73" stroke-width="5" stroke-linecap="round"/></svg>') no-repeat bottom right / 100% 0.22em;
   padding-bottom: 0.12em;
 }
 
@@ -958,7 +958,7 @@ a:focus-visible {
   cursor: pointer;
   box-shadow: 0 3px 0 rgba(38, 51, 45, 0.25);
   transition: transform 0.15s;
-  border-radius: 15px 255px 15px 225px/225px 15px 255px 15px;
+  border-radius: 15px 255px 15px 225px / 225px 15px 255px 15px;
 }
 .btn:visited, .btn:hover, .btn:focus, .btn:active {
   color: #fff;
@@ -1129,7 +1129,7 @@ a:focus-visible {
   font-size: 24px;
   line-height: 1;
   cursor: pointer;
-  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+  border-radius: 15px 225px 15px 255px / 255px 15px 225px 15px;
 }
 .menu-toggle:hover, .menu-toggle:focus, .menu-toggle:active {
   background: none;
@@ -1280,7 +1280,7 @@ a:focus-visible {
   border: 2.5px solid #f4ead8;
   color: #f4ead8;
   transition: transform 0.2s;
-  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+  border-radius: 15px 225px 15px 255px / 255px 15px 225px 15px;
 }
 .site-footer__social a:visited {
   color: #f4ead8;
@@ -1291,7 +1291,7 @@ a:focus-visible {
   transform: rotate(6deg);
 }
 .site-footer__social a:last-child {
-  border-radius: 15px 255px 15px 225px/225px 15px 255px 15px;
+  border-radius: 15px 255px 15px 225px / 225px 15px 255px 15px;
 }
 .site-footer__social a:last-child:hover, .site-footer__social a:last-child:focus-visible {
   transform: rotate(-6deg);
@@ -1381,7 +1381,7 @@ a:focus-visible {
   box-shadow: 0 4px 0 rgba(38, 51, 45, 0.3);
   transition: transform 0.2s;
   pointer-events: auto;
-  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+  border-radius: 15px 225px 15px 255px / 255px 15px 225px 15px;
 }
 .fp-hero__badge:hover {
   transform: rotate(8deg) scale(1.06);
@@ -1473,18 +1473,18 @@ a:focus-visible {
 
 .fp-intro__frame {
   position: absolute;
-  inset: -14px -10px 10px 6px;
+  inset: -14px 6px 10px -10px;
   border: 3px dashed var(--apricot);
   transform: rotate(-4deg);
-  border-radius: 42% 58% 45% 55%/58% 48% 52% 42%;
+  border-radius: 42% 58% 45% 55% / 58% 48% 52% 42%;
 }
 
 .fp-intro__blob {
   position: relative;
   width: min(420px, 100%);
   overflow: hidden;
-  aspect-ratio: 1/0.92;
-  border-radius: 42% 58% 45% 55%/58% 48% 52% 42%;
+  aspect-ratio: 1 / 0.92;
+  border-radius: 42% 58% 45% 55% / 58% 48% 52% 42%;
 }
 
 .fp-intro__img {
@@ -1560,7 +1560,7 @@ a:focus-visible {
   letter-spacing: 1.5px;
   text-transform: uppercase;
   transform: rotate(3deg);
-  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+  border-radius: 15px 225px 15px 255px / 255px 15px 225px 15px;
 }
 
 .fp-theme__title {
@@ -1594,7 +1594,7 @@ a:focus-visible {
   transform: rotate(-2deg);
   box-shadow: 0 6px 0 var(--year-accent-soft);
   transition: transform 0.2s;
-  border-radius: 25px 255px 25px 225px/225px 25px 255px 25px;
+  border-radius: 25px 255px 25px 225px / 225px 25px 255px 25px;
 }
 @supports (box-shadow: 0 0 0 color-mix(in oklab, red 40%, transparent)) {
   .fp-countdown {
@@ -1645,7 +1645,7 @@ a:focus-visible {
   text-decoration: none;
   transform: rotate(0.6deg);
   transition: transform 0.2s, box-shadow 0.2s;
-  border-radius: 20px 255px 20px 225px/225px 20px 255px 20px;
+  border-radius: 20px 255px 20px 225px / 225px 20px 255px 20px;
 }
 .fp-card:visited {
   color: var(--ink);
@@ -1679,7 +1679,7 @@ a:focus-visible {
 .fp-card--info {
   border-color: var(--apricot);
   transform: rotate(-0.8deg);
-  border-radius: 255px 20px 225px 20px/20px 225px 20px 255px;
+  border-radius: 255px 20px 225px 20px / 20px 225px 20px 255px;
 }
 .fp-card--info .fp-card__icon {
   color: var(--apricot);
@@ -1692,7 +1692,7 @@ a:focus-visible {
 .fp-card--signup {
   border-color: var(--year-accent);
   transform: rotate(0.8deg);
-  border-radius: 20px 225px 20px 255px/255px 20px 225px 20px;
+  border-radius: 20px 225px 20px 255px / 255px 20px 225px 20px;
 }
 .fp-card--signup .fp-card__icon {
   color: var(--year-accent);
@@ -1774,7 +1774,7 @@ a:focus-visible {
   position: relative;
   width: 100%;
   overflow: hidden;
-  aspect-ratio: 4/3;
+  aspect-ratio: 4 / 3;
 }
 
 .fp-polaroid__img {
@@ -1890,7 +1890,7 @@ a:focus-visible {
   background: #fffdf6;
   border: 2.5px dashed var(--sage);
   transition: transform 0.2s;
-  border-radius: 18px 255px 18px 225px/225px 18px 255px 18px;
+  border-radius: 18px 255px 18px 225px / 225px 18px 255px 18px;
 }
 .fp-sponsor:hover, .fp-sponsor:focus-visible {
   transform: rotate(0deg) scale(1.04);
@@ -1949,7 +1949,7 @@ a:focus-visible {
   color: var(--ink);
   font-family: "Nunito", sans-serif;
   font-size: 16px;
-  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+  border-radius: 15px 225px 15px 255px / 255px 15px 225px 15px;
 }
 .search-form .search-field:focus-visible {
   outline: 3px solid var(--year-accent);
@@ -1964,7 +1964,7 @@ a:focus-visible {
   font-weight: 900;
   font-size: 16px;
   cursor: pointer;
-  border-radius: 15px 255px 15px 225px/225px 15px 255px 15px;
+  border-radius: 15px 255px 15px 225px / 225px 15px 255px 15px;
 }
 
 .page-band {
@@ -1997,7 +1997,7 @@ a:focus-visible {
   letter-spacing: 1.5px;
   text-transform: uppercase;
   transform: rotate(3deg);
-  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+  border-radius: 15px 225px 15px 255px / 255px 15px 225px 15px;
 }
 
 .page-band__title {
@@ -2112,7 +2112,7 @@ a:focus-visible {
   right: 0;
   width: 16px;
   height: 16px;
-  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M2 9 L6 13 L14 3" fill="none" stroke="%23588c7e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>') no-repeat center/contain;
+  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M2 9 L6 13 L14 3" fill="none" stroke="%23588c7e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>') no-repeat center / contain;
 }
 .entry-content ol {
   max-width: 66ch;
@@ -2143,18 +2143,18 @@ a:focus-visible {
 
 .page-blob__frame {
   position: absolute;
-  inset: -12px -8px 8px 4px;
+  inset: -12px 4px 8px -8px;
   border: 3px dashed var(--apricot);
   transform: rotate(-4deg);
-  border-radius: 42% 58% 45% 55%/58% 48% 52% 42%;
+  border-radius: 42% 58% 45% 55% / 58% 48% 52% 42%;
 }
 
 .page-blob__media {
   position: relative;
   width: 100%;
   overflow: hidden;
-  aspect-ratio: 1/0.9;
-  border-radius: 42% 58% 45% 55%/58% 48% 52% 42%;
+  aspect-ratio: 1 / 0.9;
+  border-radius: 42% 58% 45% 55% / 58% 48% 52% 42%;
 }
 .page-blob__media img {
   display: block;
@@ -2182,7 +2182,7 @@ a:focus-visible {
   background: #fffdf6;
   border: 3px solid var(--sage);
   transform: rotate(0.8deg);
-  border-radius: 20px 255px 20px 225px/225px 20px 255px 20px;
+  border-radius: 20px 255px 20px 225px / 225px 20px 255px 20px;
 }
 .page-facts p {
   margin: 0;
@@ -2190,7 +2190,7 @@ a:focus-visible {
 }
 
 .page-facts__title {
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
   margin: 0;
   font-size: 34px;
   line-height: 1;
@@ -2213,7 +2213,7 @@ a:focus-visible {
   padding: 36px 32px;
   background: var(--year-accent-tint);
   border: 3px solid var(--year-accent);
-  border-radius: 25px 255px 25px 225px/225px 25px 255px 25px;
+  border-radius: 25px 255px 25px 225px / 225px 25px 255px 25px;
 }
 @supports (background: color-mix(in oklab, red 10%, white)) {
   .page-cta__box {
@@ -2283,7 +2283,7 @@ a:focus-visible {
   padding: 30px 26px;
   border: 3px dashed var(--apricot);
   text-align: center;
-  border-radius: 20px 255px 20px 225px/255px 20px 225px 20px;
+  border-radius: 20px 255px 20px 225px / 255px 20px 225px 20px;
 }
 .wp-block-pullquote blockquote {
   max-width: none;
@@ -2364,7 +2364,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   cursor: pointer;
   box-shadow: 0 3px 0 rgba(38, 51, 45, 0.25);
   transition: transform 0.15s;
-  border-radius: 15px 255px 15px 225px/225px 15px 255px 15px;
+  border-radius: 15px 255px 15px 225px / 225px 15px 255px 15px;
 }
 .wp-block-button__link:visited, .wp-block-button__link:hover, .wp-block-button__link:focus, .wp-block-button__link:active {
   color: #fff;
@@ -2401,7 +2401,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   background: #fffdf6;
   border: 2px solid var(--sage);
   font-size: 17px;
-  border-radius: 15px 255px 15px 225px/225px 15px 255px 15px;
+  border-radius: 15px 255px 15px 225px / 225px 15px 255px 15px;
 }
 .wp-block-details summary {
   font-weight: 900;
@@ -2478,11 +2478,11 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   content: "";
   position: absolute;
   z-index: 0;
-  inset: -13px -13px -9px -9px;
+  inset: -13px -9px -9px -13px;
   border: 3px dashed var(--apricot);
   transform: rotate(-3deg);
   pointer-events: none;
-  border-radius: 18px 225px 18px 255px/255px 18px 225px 18px;
+  border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px;
 }
 :is(.entry-content, .editor-styles-wrapper) .wp-block-media-text__media img {
   position: relative;
@@ -2490,7 +2490,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   display: block;
   width: 100%;
   box-shadow: 0 10px 26px rgba(38, 51, 45, 0.18);
-  border-radius: 18px 225px 18px 255px/255px 18px 225px 18px;
+  border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px;
 }
 
 :is(.entry-content, .editor-styles-wrapper) .wp-block-media-text:nth-of-type(even) .wp-block-media-text__media {
@@ -2498,7 +2498,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
 }
 :is(.entry-content, .editor-styles-wrapper) .wp-block-media-text:nth-of-type(even) .wp-block-media-text__media::after {
   transform: rotate(3deg);
-  border-radius: 18px 255px 18px 225px/225px 18px 255px 18px;
+  border-radius: 18px 255px 18px 225px / 225px 18px 255px 18px;
 }
 
 @container cjw-content (max-width: 760px) {
@@ -2638,7 +2638,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   height: auto;
   border-radius: 0;
   object-fit: cover;
-  aspect-ratio: 4/3;
+  aspect-ratio: 4 / 3;
 }
 :is(.entry-content, .editor-styles-wrapper) .wp-block-gallery.is-style-fotostrook.has-nested-images figure.wp-block-image:not(#individual-image) figcaption {
   position: static;
@@ -2888,7 +2888,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   padding: 26px 28px 28px;
   background: #fffdf6;
   border: 3px solid var(--sage);
-  border-radius: 25px 255px 25px 225px/225px 25px 255px 25px;
+  border-radius: 25px 255px 25px 225px / 225px 25px 255px 25px;
 }
 
 .verhuur-fit__title {
@@ -2924,7 +2924,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   font-weight: 700;
   font-size: 17px;
   font-variant-numeric: tabular-nums;
-  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+  border-radius: 15px 225px 15px 255px / 255px 15px 225px 15px;
 }
 .verhuur-fit__form input:focus-visible {
   outline: 3px solid var(--year-accent);
@@ -3001,7 +3001,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   padding: 20px 20px 18px;
   background: #fffdf6;
   border: 2px solid var(--sage);
-  border-radius: 15px 255px 15px 225px/225px 15px 255px 15px;
+  border-radius: 15px 255px 15px 225px / 225px 15px 255px 15px;
 }
 
 .verhuur-kaart__aantal {
@@ -3015,7 +3015,7 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
   font-size: 13px;
   letter-spacing: 0.4px;
   transform: rotate(3deg);
-  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+  border-radius: 15px 225px 15px 255px / 255px 15px 225px 15px;
 }
 .verhuur-kaart__aantal--vraag {
   background: var(--sage-deep);
