@@ -15,11 +15,11 @@
         "color-function-notation": null,
         "color-hex-length": null,
         "custom-property-pattern": null,
-        "declaration-block-single-line-max-declarations": null,
         "keyframes-name-pattern": null,
         "keyframe-selector-notation": null,
         "media-feature-range-notation": null,
         "rule-empty-line-before": null,
-        "selector-class-pattern": null
+        "selector-class-pattern": null,
+        "selector-no-deprecated": null
     }
 }
