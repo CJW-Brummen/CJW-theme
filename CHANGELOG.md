@@ -1,0 +1,9 @@
+# Changelog
+
+## [1.5.1](https://github.com/CJW-Brummen/CJW-theme/compare/v1.5.0...v1.5.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* require PHP 8.5 in the theme header ([#106](https://github.com/CJW-Brummen/CJW-theme/issues/106)) ([7802ec6](https://github.com/CJW-Brummen/CJW-theme/commit/7802ec6ed3f109fd686c37863b16f1add72822ae))
+* require PHP 8.5 in the theme header, matching composer.json ([7802ec6](https://github.com/CJW-Brummen/CJW-theme/commit/7802ec6ed3f109fd686c37863b16f1add72822ae))
