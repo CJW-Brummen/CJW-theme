@@ -184,7 +184,7 @@ jobs:
           # msgctxt, translator comments -- is still compared, so a string that
           # is added, removed or reworded still fails.
           strip() {
-            grep -v -e '^"POT-Creation-Date' -e '^# Copyright' -e '^#: ' "$1"
+            grep -v -e '^"POT-Creation-Date' -e '^"Project-Id-Version' -e '^# Copyright' -e '^#: ' "$1"
           }
 
           if ! diff -u \

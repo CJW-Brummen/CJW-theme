@@ -121,6 +121,7 @@ jobs:
             package-lock.json package.json phpcs.xml.dist \
             phpstan-bootstrap.php phpstan.neon.dist \
             phpunit.xml.dist phpunit-integration.xml.dist tests \
+            .release-please-manifest.json CHANGELOG.md release-please-config.json \
             sass style.css.map
           cd ..
 
