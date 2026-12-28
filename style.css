@@ -950,7 +950,8 @@ a:focus-visible {
 }
 /* Buttons
 --------------------------------------------- */
-.btn {
+.btn, .cjw-wizard-container .cjw-wizard-actions button.button-primary,
+.cjw-wizard-container a.cjw-wizard-pay {
   display: inline-block;
   padding: 11px 24px;
   background: var(--year-accent);
@@ -966,13 +967,20 @@ a:focus-visible {
   transition: transform 0.15s;
   border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
 }
-.btn:visited, .btn:hover, .btn:focus, .btn:active {
+.btn:visited, .cjw-wizard-container .cjw-wizard-actions button.button-primary:visited,
+.cjw-wizard-container a.cjw-wizard-pay:visited, .btn:hover, .cjw-wizard-container .cjw-wizard-actions button.button-primary:hover,
+.cjw-wizard-container a.cjw-wizard-pay:hover, .btn:focus, .cjw-wizard-container .cjw-wizard-actions button.button-primary:focus,
+.cjw-wizard-container a.cjw-wizard-pay:focus, .btn:active, .cjw-wizard-container .cjw-wizard-actions button.button-primary:active,
+.cjw-wizard-container a.cjw-wizard-pay:active {
   color: #fff;
 }
-.btn:hover, .btn:focus-visible {
+.btn:hover, .cjw-wizard-container .cjw-wizard-actions button.button-primary:hover,
+.cjw-wizard-container a.cjw-wizard-pay:hover, .btn:focus-visible, .cjw-wizard-container .cjw-wizard-actions button.button-primary:focus-visible,
+.cjw-wizard-container a.cjw-wizard-pay:focus-visible {
   transform: rotate(-2deg) scale(1.05);
 }
-.btn:active {
+.btn:active, .cjw-wizard-container .cjw-wizard-actions button.button-primary:active,
+.cjw-wizard-container a.cjw-wizard-pay:active {
   transform: scale(0.95, 0.92);
 }
 
@@ -3248,4 +3256,54 @@ hr.wp-block-separator.wp-block-separator:not(.is-style-wide, .is-style-dots) {
 :is(.entry-content, .editor-styles-wrapper) :is(.verhuur-fit__notice, .verhuur-kaart__op, .verhuur-kaart__maat, .verhuur-kaart__voor, .verhuur-rek__legenda) {
   margin-block: 0;
   max-width: none;
+}
+
+/* Registration form
+--------------------------------------------- */
+div.cjw-wizard-container,
+div.cjw-wizard-camp-intro,
+div.cjw-wizard-camp-closed,
+div.cjw-wizard-unavailable {
+  --cjw-primary: var(--sage-deep);
+  --cjw-primary-hover: var(--forest);
+  --cjw-bg-soft: var(--paper);
+  --cjw-border: #ddd4c2;
+  --cjw-text: var(--ink);
+  font-family: "Nunito", sans-serif;
+}
+
+.cjw-wizard-container .cjw-wizard-progress-bar {
+  background: var(--sage-deep);
+}
+.cjw-wizard-container .cjw-field input:focus,
+.cjw-wizard-container .cjw-field textarea:focus {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--sage) 35%, transparent);
+}
+.cjw-wizard-container input[type=radio],
+.cjw-wizard-container input[type=checkbox] {
+  accent-color: var(--sage-deep);
+}
+.cjw-wizard-container .cjw-error-summary ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+.cjw-wizard-container .cjw-error-summary ul li {
+  padding-left: 0;
+}
+.cjw-wizard-container .cjw-error-summary ul li::before {
+  content: none;
+}
+.cjw-wizard-container button.button {
+  padding: 9px 20px;
+  background: transparent;
+  color: var(--sage-deep);
+  border: 2px solid var(--sage-deep);
+  font-family: "Nunito", sans-serif;
+  font-weight: 900;
+  cursor: pointer;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+.cjw-wizard-container .cjw-wizard-actions button.button-primary:hover,
+.cjw-wizard-container a.cjw-wizard-pay:hover {
+  background: var(--year-accent);
 }
