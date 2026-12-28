@@ -1,0 +1,73 @@
+@use "tokens";
+@use "buttons";
+
+// The registration form comes from the cjw plugin, which ships a neutral
+// WordPress look. Its stylesheet loads after this one, so every rule here has
+// to be more specific than the one it replaces.
+
+div.cjw-wizard-container,
+div.cjw-wizard-camp-intro,
+div.cjw-wizard-camp-closed,
+div.cjw-wizard-unavailable {
+	--cjw-primary: var(--sage-deep);
+	--cjw-primary-hover: var(--forest);
+	--cjw-bg-soft: var(--paper);
+	--cjw-border: #ddd4c2;
+	--cjw-text: var(--ink);
+
+	font-family: tokens.$cjw-font-body;
+}
+
+.cjw-wizard-container {
+
+	.cjw-wizard-progress-bar {
+		background: var(--sage-deep);
+	}
+
+	.cjw-field input:focus,
+	.cjw-field textarea:focus {
+		box-shadow: 0 0 0 3px color-mix(in srgb, var(--sage) 35%, transparent);
+	}
+
+	input[type="radio"],
+	input[type="checkbox"] {
+		accent-color: var(--sage-deep);
+	}
+
+	// Page content ticks its list items; a list of errors is not a list of wins.
+	.cjw-error-summary ul {
+		list-style: disc;
+		padding-left: 20px;
+
+		li {
+			padding-left: 0;
+
+			&::before {
+				content: none;
+			}
+		}
+	}
+
+	button.button {
+		padding: 9px 20px;
+		background: transparent;
+		color: var(--sage-deep);
+		border: 2px solid var(--sage-deep);
+		font-family: tokens.$cjw-font-body;
+		font-weight: 900;
+		cursor: pointer;
+
+		@include tokens.cjw-sketch-radius;
+	}
+
+	.cjw-wizard-actions button.button-primary,
+	a.cjw-wizard-pay {
+		// Same button as the rest of the site; .btn is a real class, not a placeholder.
+		// stylelint-disable-next-line scss/at-extend-no-missing-placeholder
+		@extend .btn;
+
+		&:hover {
+			background: var(--year-accent);
+		}
+	}
+}
