@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "38991509515a994afc111089e4dfba172c62c328",
+  "include-component-in-tag": false,
+  "packages": {
+    ".": {
+      "release-type": "simple",
+      "extra-files": [
+        "functions.php",
+        "sass/style.scss",
+        "style.css",
+        "style-rtl.css"
+      ]
+    }
+  }
+}
